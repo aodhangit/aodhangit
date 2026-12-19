@@ -1,4 +1,4 @@
-# Hi, I'm Ao 👋
+# Hi, I'm Aodhan! 
 
 I'm a senior at **Brandeis University** studying Health: Science, Society & Policy with a minor in Legal Studies. I'm interested in where **health, law, technology, and policy** meet: how institutions govern new technology, and how social factors shape health outcomes.
 
