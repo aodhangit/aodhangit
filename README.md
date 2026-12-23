@@ -1,6 +1,6 @@
-# Hi, I'm Aodhan! 
+Aodhan Kawakyu-OConnor
 
-I'm a senior at **Brandeis University** studying Health: Science, Society & Policy with a minor in Legal Studies. I'm interested in where **health, law, technology, and policy** meet: how institutions govern new technology, and how social factors shape health outcomes.
+Senior @ **Brandeis University** studying Health: Science, Society & Policy with a minor in Legal Studies. Interested in how **health, law, technology, and policy** meet: how institutions govern new technology, and how social factors shape health outcomes.
 
 ### Projects
 - ** Biomedical Methods Atlas: Search 127,829 new NIH research grants (2018–2026) by method: live animals, lab-grown models and AI.
