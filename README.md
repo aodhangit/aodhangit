@@ -12,6 +12,8 @@ Senior @ **Brandeis University** studying Health: Science, Society & Policy with
 - Research Assistant, AI governance policy analysis, Warner School of Education
 - Student Volunteer, The Right to Immigration Institute (asylum support)
 - Associate, Intervol Rochester
+- Data Analysis (Excel) GCA with The Grammy Recording Studios 
+- Data Visualization (Tableau) GCA with Intel 
 
 ### Tools
 Python · Excel · Tableau · Codex
