@@ -3,7 +3,8 @@
 I'm a senior at **Brandeis University** studying Health: Science, Society & Policy with a minor in Legal Studies. I'm interested in where **health, law, technology, and policy** meet: how institutions govern new technology, and how social factors shape health outcomes.
 
 ### Projects
-- **[Generative AI Policies at U.S. R1 Universities](https://github.com/aodhangit/r1-genai-policy)**: a dataset and analysis of AI guidance at all 187 R1 research universities (Warner School of Education, University of Rochester)
+- ** Biomedical Methods Atlas: Search 127,829 new NIH research grants (2018–2026) by method: live animals, lab-grown models and AI.
+- ** [Generative AI Policies at U.S. R1 Universities] dataset and analysis of AI guidance at all 187 R1 research universities (Warner School of Education, University of Rochester)
 - **Socioeconomic Status and Type 2 Diabetes in Denmark**: a regional epidemiology analysis from my semester at DIS Copenhagen 
 
 ### Experience
@@ -13,9 +14,9 @@ I'm a senior at **Brandeis University** studying Health: Science, Society & Poli
 - Associate, Intervol Rochester
 
 ### Tools
-Python · Excel · Tableau
+Python · Excel · Tableau · Codex
 
 
-### 📫 Connect
+### Connect
 [LinkedIn] www.linkedin.com/in/aodhank 
 
